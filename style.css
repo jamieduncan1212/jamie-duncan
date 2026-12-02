@@ -114,6 +114,7 @@
   .footer-layout .left-column {
     align-items: flex-start;
     text-align: left;
+    width: 25%;
   }
 
   .footer-layout .vertical-icons,
@@ -324,7 +325,23 @@ button {
 }
 
 .footer-layout {
-  align-items: center;
+  align-items: flex-start;
+}
+
+.footer-layout .left-column h2 {
+  margin-top: 0;
+}
+
+.footer-layout .vertical-icons {
+  margin-inline: 0;
+}
+
+@media (min-width: 701px) {
+  .footer-layout {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
 }
 
 .footer-layout .left-column,
@@ -421,6 +438,16 @@ footer {
   text-align: center;
   padding: 1rem;
   margin-top: 2rem;
+}
+
+.light-theme footer {
+  background-color: #85287C;
+  color: #FFFEF0;
+}
+
+.dark-theme footer {
+  background-color: #FFFEF0;
+  color: #85287C;
 }
 
 /* Styling for the personal interest slideshow */
