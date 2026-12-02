@@ -106,23 +106,6 @@
   .experience-layout {
     grid-template-columns: 1fr;
   }
-
-  .footer-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-layout .left-column {
-    align-items: center;
-    text-align: center;
-    width: auto;
-  }
-
-  .footer-layout .vertical-icons,
-  .footer-layout .vertical-icons li {
-    width: 100%;
-    margin-inline: 0;
-    text-align: left;
-  }
 }
 
 .pubList p {
@@ -412,6 +395,34 @@ button {
 
 .icon-link {
   font-size: 2em;
+}
+
+@media (max-width: 700px) {
+  .footer-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-layout .left-column {
+    align-items: center;
+    text-align: center;
+    width: auto;
+  }
+
+  .footer-layout .right-column {
+    align-items: center;
+  }
+
+  .footer-layout .vertical-icons {
+    width: fit-content;
+    margin-inline: auto;
+  }
+
+  .footer-layout .vertical-icons li {
+    width: auto;
+    margin-inline: 0;
+  }
 }
 
 /* Styling for lists with icons as bullet points */
