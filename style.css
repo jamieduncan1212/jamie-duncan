@@ -112,9 +112,9 @@
   }
 
   .footer-layout .left-column {
-    align-items: flex-start;
-    text-align: left;
-    width: 25%;
+    align-items: center;
+    text-align: center;
+    width: auto;
   }
 
   .footer-layout .vertical-icons,
